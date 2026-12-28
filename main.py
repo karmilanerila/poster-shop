@@ -12,6 +12,7 @@ def validate(entry):
     and free of surrounding whitespace or carriage returns.
     """
     assert isinstance(entry, str)
+    assert entry, "entry must not be empty"
     assert 1 <= len(entry) <= 1000, len(entry)
     assert entry.strip() == entry
     assert "\r" not in entry
