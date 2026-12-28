@@ -6,6 +6,12 @@ ENTRY = 'A poster for Cut & Confession, a barber shop.\n\nThe words: TELL IT TO 
 
 
 def validate(entry):
+    """Check the hired entry text against the bounty limits.
+
+    The whole poster text must be non-empty, at most 1000 characters,
+    and free of surrounding whitespace or carriage returns.
+    """
+    assert isinstance(entry, str)
     assert 1 <= len(entry) <= 1000, len(entry)
     assert entry.strip() == entry
     assert "\r" not in entry
@@ -13,6 +19,7 @@ def validate(entry):
 
 
 def main():
+    """Validate the entry, then write it with one trailing newline."""
     entry = validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:

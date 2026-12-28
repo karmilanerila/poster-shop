@@ -1,6 +1,7 @@
 # poster-shop
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
+![make.fun](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/karmilanerila/poster-shop/rank.svg)
 
 Entry for make.fun bounty "The Whole Poster: Shop Window Stories".
 
